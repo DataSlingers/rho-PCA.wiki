@@ -7,7 +7,7 @@ We can find _K_ vectors that correspond to the strongest patterns in each mode.
 This allows us to analyze modes individually, or a combination of them. 
 We compute decompositions using a variant of CP-Decomposition, which decomposes the data tensor into the sum of outer products between vectors as shown below.
 
-$X = e^x$
+![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
 
 
