@@ -5,7 +5,8 @@ rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux 
 It depends on the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org).
 
 ## Data
-The data sets from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
+The pre-processed data sets from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
+This data was processed using 
 
 ## Examples
 We provide two examples 
@@ -31,4 +32,4 @@ The BibTex entry is:
 `
 
 ## References
-
+Magnotti, John F., Zhengjia Wang, and Michael S. Beauchamp. "RAVE: comprehensive open-source software for reproducible analysis and visualization of intracranial EEG data." _NeuroImage_ 223 (2020): 117341.
