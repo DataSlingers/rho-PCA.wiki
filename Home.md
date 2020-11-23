@@ -9,7 +9,10 @@ We compute decompositions using a variant of CP-Decomposition, which decomposes 
 
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
+rhoPCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:
+![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq2.png)
 
+![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
 
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
