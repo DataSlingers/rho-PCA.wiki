@@ -22,11 +22,11 @@ Geyer, Kelly, et al. "Interpretable Visualization and Higher-Order Dimension Red
 
 The BibTex entry is:    
 `
-@article{geyer2020interpretable,
-  title={Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data},
-  author={Geyer, Kelly and Campbell, Frederick and Chang, Andersen and Magnotti, John and Beauchamp, Michael and Allen, Genevera I},
-  journal={arXiv preprint arXiv:2011.09447},
-  year={2020}
+@article{geyer2020interpretable,    
+  title={Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data},    
+  author={Geyer, Kelly and Campbell, Frederick and Chang, Andersen and Magnotti, John and Beauchamp, Michael and Allen, Genevera I},    
+  journal={arXiv preprint arXiv:2011.09447},    
+  year={2020}   
 }
 `
 
