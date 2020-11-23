@@ -6,7 +6,6 @@ Analogous to regularized PCA, rhoPCA helps identify influencing components for e
 We can find _K_ vectors that correspond to the strongest patterns in each mode. 
 This allows us to analyze modes individually, or a combination of them. 
 We compute decompositions using a variant of CP-Decomposition, which decomposes the data tensor into the sum of outer products between vectors as shown below.
-
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
 rhoPCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:
@@ -19,11 +18,13 @@ rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux 
 It depends on the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [1].
 
 ## Data
-The processed data sets from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
-This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [2,3]  and [RAVE](https://openwetware.org/wiki/RAVE) [4].
+The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
+This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [2,3]  and [RAVE](https://openwetware.org/wiki/RAVE) [4]. Additionally, it is centered and scaled by trial. Please refer to the original paper for details.
 
 ## Examples
 We provide two examples 
+
+
 
 
 Visualizations
