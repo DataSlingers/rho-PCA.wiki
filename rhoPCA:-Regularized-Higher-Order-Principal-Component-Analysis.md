@@ -12,7 +12,7 @@ We provide two examples
 
 
 ## Visualizations
-
+The visualizations from the paper may be recreated using [RAVE](https://openwetware.org/wiki/RAVE).
 
 ## Citation
 If you use this package, please cite:    
