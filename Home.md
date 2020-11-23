@@ -1,7 +1,7 @@
 ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human brain via electrodes placed directly on the cortical surface during neurosurgery. 
 It records activity at an extremely fast temporal resolution, that results in highly structured data.
 ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
-We denote this as a tensor, <img src="https://render.githubusercontent.com/render/math?math=\mathbfcal{X}^{\text{\#trials} \times \text{\#electrodes} \times \text{\#frequencies} \times \text{\#time stamps}}">
+We denote this as a tensor, <img src="https://render.githubusercontent.com/render/math?math=\mathcal{X}^{\text{\#trials} \times \text{\#electrodes} \times \text{\#frequencies} \times \text{\#time stamps}}">
 
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
