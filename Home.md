@@ -1,4 +1,7 @@
-intro here...
+ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human brain via electrodes placed directly on the cortical surface during neurosurgery. 
+It records activity at an extremely fast temporal resolution, that results in highly structured data.
+ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
+We denote this as a tensor, <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
@@ -13,7 +16,11 @@ We provide two examples
 
 
 ## Visualizations
+After running
+
 The visualizations from this paper may be recreated using [RAVE](https://openwetware.org/wiki/RAVE) [2].
+
+
 
 ## Citation
 If you use this package, please cite:    
@@ -32,10 +39,7 @@ The BibTex entry is:
 `
 
 ## References
-1. Brett W. Bader, Tamara G. Kolda and others. MATLAB Tensor Toolbox, Version 2.6. Available online at https://www.tensortoolbox.org, 2020.
-
-2. Oostenveld, R., Fries, P., Maris, E., & Schoffelen, J. M. (2011). FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. _Computational intelligence and neuroscience_, 2011.
-
-3. MATLAB. (2019). _version 9.6.0 (R2019a)._ Natick, Massachusetts: The MathWorks Inc. 
-
+1. Brett W. Bader, Tamara G. Kolda and others. MATLAB Tensor Toolbox, Version 2.6. Available online at https://www.tensortoolbox.org, 2020.    
+2. Oostenveld, R., Fries, P., Maris, E., & Schoffelen, J. M. (2011). FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. _Computational intelligence and neuroscience_, 2011.    
+3. MATLAB. (2019). _version 9.6.0 (R2019a)._ Natick, Massachusetts: The MathWorks Inc.    
 4. Magnotti, J. F., Wang, Z., & Beauchamp, M. S. (2020). RAVE: comprehensive open-source software for reproducible analysis and visualization of intracranial EEG data. _NeuroImage_, 223, 117341.
