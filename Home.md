@@ -23,8 +23,9 @@ This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [2,3] 
 We provide two examples 
 
 
-## Visualizations
+Visualizations
 After running
+
 
 
 
