@@ -2,7 +2,7 @@ ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human
 It records activity at an extremely fast temporal resolution, that results in highly structured data.
 ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
 
-Analogous to regularized PCA, rhoPCA helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
+Analogous to regularized PCA, rhoPCA [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
 We can find _K_ vectors that correspond to the strongest patterns in each mode. 
 This allows us to analyze modes individually, or a combination of them. 
 We compute decompositions using a variant of CP-Decomposition, which decomposes the data tensor into the sum of outer products between vectors as shown below.
@@ -15,11 +15,11 @@ rhoPCA ultimately solves the following tensor decomposition optimization problem
 
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
-It depends on the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [1].
+It depends on the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [2].
 
 ## Data
 The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
-This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [2,3]  and [RAVE](https://openwetware.org/wiki/RAVE) [4]. Additionally, it is centered and scaled by trial. Please refer to the original paper for details.
+This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, it is centered and scaled by trial. Please refer to the original paper for details.
 
 ## Examples
 We provide two examples 
@@ -33,14 +33,14 @@ After running
 
 
 
-The visualizations from this paper may be recreated using [RAVE](https://openwetware.org/wiki/RAVE) [2].
+The visualizations from this paper may be recreated using [RAVE](https://openwetware.org/wiki/RAVE) [5].
 
 
 
 ## Citation
 If you use this package, please cite:    
 `
-Geyer, Kelly, et al. "Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data." arXiv preprint arXiv:2011.09447 (2020).
+Geyer, K., Campbell, F., Chang, A., Magnotti, J., Beauchamp, M., & Allen, G. I. (2020). Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data. arXiv preprint arXiv:2011.09447.
 `
 
 The BibTex entry is:    
@@ -54,7 +54,8 @@ The BibTex entry is:
 `
 
 ## References
-1. Brett W. Bader, Tamara G. Kolda and others. MATLAB Tensor Toolbox, Version 2.6. Available online at https://www.tensortoolbox.org, 2020.    
-2. Oostenveld, R., Fries, P., Maris, E., & Schoffelen, J. M. (2011). FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. _Computational intelligence and neuroscience_, 2011.    
-3. MATLAB. (2019). _version 9.6.0 (R2019a)._ Natick, Massachusetts: The MathWorks Inc.    
-4. Magnotti, J. F., Wang, Z., & Beauchamp, M. S. (2020). RAVE: comprehensive open-source software for reproducible analysis and visualization of intracranial EEG data. _NeuroImage_, 223, 117341.
+1. Geyer, K., Campbell, F., Chang, A., Magnotti, J., Beauchamp, M., & Allen, G. I. (2020). Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data. _arXiv preprint arXiv:2011.09447_.    
+2. Brett W. Bader, Tamara G. Kolda and others. MATLAB Tensor Toolbox, Version 2.6. Available online at https://www.tensortoolbox.org, 2020.    
+3. Oostenveld, R., Fries, P., Maris, E., & Schoffelen, J. M. (2011). FieldTrip: open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data. _Computational intelligence and neuroscience_, 2011.    
+4. MATLAB. (2019). _version 9.6.0 (R2019a)._ Natick, Massachusetts: The MathWorks Inc.    
+5. Magnotti, J. F., Wang, Z., & Beauchamp, M. S. (2020). RAVE: comprehensive open-source software for reproducible analysis and visualization of intracranial EEG data. _NeuroImage_, 223, 117341.
