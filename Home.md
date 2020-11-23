@@ -3,6 +3,8 @@ It records activity at an extremely fast temporal resolution, that results in hi
 ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
 We denote this as a tensor, <img src="https://render.githubusercontent.com/render/math?math=X^{\text{\#trials}}">
 
+![formula](https://render.githubusercontent.com/render/math?math=e^{i \pi}%20=%20-1)
+
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
 It depends on the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [1].
