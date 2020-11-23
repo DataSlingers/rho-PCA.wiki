@@ -32,4 +32,6 @@ The BibTex entry is:
 `
 
 ## References
+Brett W. Bader, Tamara G. Kolda and others. MATLAB Tensor Toolbox, Version 2.6. Available online at https://www.tensortoolbox.org, 2020.
+
 Magnotti, John F., Zhengjia Wang, and Michael S. Beauchamp. "RAVE: comprehensive open-source software for reproducible analysis and visualization of intracranial EEG data." _NeuroImage_ 223 (2020): 117341.
