@@ -15,12 +15,12 @@ We provide two examples
 
 
 ## Citation
-If you use this package, please cite:
+If you use this package, please cite:    
 `
 Geyer, Kelly, et al. "Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data." arXiv preprint arXiv:2011.09447 (2020).
 `
 
-The BibTex entry is:
+The BibTex entry is:    
 `
 @article{geyer2020interpretable,
   title={Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data},
