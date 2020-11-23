@@ -16,16 +16,19 @@ We provide two examples
 
 ## Citation
 If you use this package, please cite:
+`
+Geyer, Kelly, et al. "Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data." arXiv preprint arXiv:2011.09447 (2020).
+`
 
 The BibTex entry is:
-`@inproceedings{Huggins:2020:VI,`
-  `author = {Huggins, Jonathan H and Kasprzak, Miko{\l}aj and Campbell, Trevor and Broderick, Tamara},`
-  `title = {{Validated Variational Inference via Practical Posterior Error Bounds}},`
-  `booktitle = {Proc. of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS)},`
-  `year = {2020}`
-`}`
-***
-
+`
+@article{geyer2020interpretable,
+  title={Interpretable Visualization and Higher-Order Dimension Reduction for ECoG Data},
+  author={Geyer, Kelly and Campbell, Frederick and Chang, Andersen and Magnotti, John and Beauchamp, Michael and Allen, Genevera I},
+  journal={arXiv preprint arXiv:2011.09447},
+  year={2020}
+}
+`
 
 ## References
 
