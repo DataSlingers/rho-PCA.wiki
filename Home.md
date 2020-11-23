@@ -25,8 +25,8 @@ This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4] 
 
 ## Examples
 We provide two scripts for tuning and running the dimension reduction techniques from [1]:
-1. rhoPCA and nested BIC tuning to select hyperparameters.
-1. rhoPLS and nested cross-validation to select hyperparameters. 
+1. [rhoPCA and nested BIC tuning to select hyperparameters.](https://github.com/DataSlingers/rho-PCA/wiki/rhoPCA-Example)
+1. [rhoPLS and nested cross-validation to select hyperparameters.](https://github.com/DataSlingers/rho-PCA/wiki/rhoPLS-Example)
 
 ## Visualizations
 There are many options to plot the interpretable factors from either rhoPCA or rhoPLS, as illustrated by [1].
