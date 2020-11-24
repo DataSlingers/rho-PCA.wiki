@@ -2,13 +2,14 @@ ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human
 It records activity at an extremely fast temporal resolution, that results in highly structured data.
 ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
 
-Analogous to regularized PCA, Regularized Higher-Order Principal Component Analysis (rhoPCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
-We can find _K_ vectors that correspond to the strongest patterns in each mode. 
+Similarly to regularized PCA, Regularized Higher-Order Principal Component Analysis (rhoPCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
+We can find _K_ vectors for each mode that correspond to the strongest patterns, within the respective mode. 
 This allows us to analyze modes individually, or a combination of them. 
-We compute decompositions using a variant of Candecomp-Parfac (CP) decomposition, that incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency, yielding directly interpretable factors.
+We compute decompositions using a variant of Candecomp-Parfac (CP) decomposition, which incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency, yielding directly interpretable factors.
+We assume that our tensor is a summation of outer products of the factor vectors:
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
-rhoPCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:
+Following steps from [1], rho-PCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq2.png)
 
 ![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
