@@ -9,7 +9,7 @@ We compute decompositions using a variant of Candecomp-Parfac (CP) decomposition
 We assume that our tensor is a summation of outer products of the factor vectors:
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
-Following steps from [1], rho-PCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:
+Following steps from [1], rho-PCA ultimately solves the following tensor decomposition optimization problem, to find interpretable factors:    
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq2.png)
 
 ![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
