@@ -14,8 +14,6 @@ ttb_path = "/path/to/tensor_toolbox";
 rpca_path = "path/to/rho-PCA/rho_pca";
 % Number of pseudo-indepentdent factors to generate.
 K = 3;
-% Number of cross-validation folds
-nFolds = 5;
 % Candidate parameters for hyperparameter tuning
 candidate_lamV = [0.1, .5];                   
 candidate_lamW = [0.1, .5];                         
@@ -23,4 +21,22 @@ candidate_alphaW = [0.1, .5];
 candidate_alphaT = [0.1, .5];                      
 % Set seed value for reproducabiltiy
 seed.value = 123;
+```
+
+### Configure the script and load the data
+We use a subset of the data for ease of demonstration. 
+All of the subjects' data is saved to a single HDF5 file.
+```matlab
+% Set seed for reproducabiltiy
+rng(seed.value);
+
+% Load dependencies
+addpath(ttb_path);              
+addpath(rpca_path);   
+savepath;   
+
+% Load data
+fprintf('Loading covariates: %s.\n', data_fn);
+X = h5read(data_fn, '/X');
+X = X(1:20,1:20,1:20,1:20);
 ```
