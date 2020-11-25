@@ -25,6 +25,7 @@ seed.value = 123;
 
 ### Configure the script and load the data
 We use a subset of the data for ease of demonstration. 
+For a formal analysis, we recommend using a much larger proportion of the data set.
 All of the subjects' data is saved to a single HDF5 file.
 ```matlab
 % Set seed for reproducabiltiy
@@ -49,4 +50,29 @@ tune = tune_rhopca(X, 'K', K, ...
     'candidate_lamW', candidate_lamW, ...
     'candidate_alphaW', candidate_alphaW, ...
     'candidate_alphaT', candidate_alphaT);
+```
+
+### Perform rho-PCA tensor decomposition of the ECoG tensor
+This function performs rho-PCA to find a set of interpretable factors that capture the variance in the data. 
+It implements Algorithm 1 from the paper, and uses the optimal hyperparameters found in the previous code block.
+```matlab
+[U, ~, ~, ~] = rhopca(X, 'K', K, ...
+    'lamV', tune.optimal_params.lamV, ...
+    'lamW', tune.optimal_params.lamW, ...
+    'alphaW', tune.optimal_params.alphaW, ...
+    'alphaT', tune.optimal_params.alphaT);
+```
+
+### Find the Cumulative Amount of Variance Explained (CAVE)
+Refer to Table 1, as well as figures, from the original paper for ideas of potential visualization with the rho-PCA factors. 
+In this section, we plot the Cumlative Amount of Variance Explained (CAVE).
+```Matlab
+cave_vals = cave(U, X, 'k', K);
+
+% Plot CAVE values
+plot(1:K, cave_vals, '-*');
+ylabel('CAVE');
+xlabel('Component (k)');
+title('Cumlative Amount of Variance Explained')
+shg
 ```
