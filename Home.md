@@ -28,7 +28,7 @@ It depends on several functions from the MATLAB package [Tensor Toolbox](https:/
 
 ## Data
 The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
-This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, it is centered and scaled by trial. Please refer to [1] for details.
+This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, the data has been centered and scaled by trial. Please refer to [1] for details.
 
 ## Examples
 We provide two scripts for tuning and running the dimension reduction techniques from [1]:
