@@ -4,7 +4,7 @@ Be sure to download the MATLAB package [Tensor Toolbox](https://www.tensortoolbo
 In this example, we look at the patient YAH.
 
 
-## Define the parameters
+### Define the parameters
 ```MATLAB
 % Set data file name
 data_fn = "/path/to/GoogleDrive/FC_data/trial_center_scale/YAH/trial_center_scale_YAH.h5";
