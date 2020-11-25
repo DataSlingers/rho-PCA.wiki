@@ -1,9 +1,14 @@
 ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human brain via electrodes placed directly on the cortical surface during neurosurgery. 
-It records activity at an extremely fast temporal resolution, that results in highly structured data.
-ECoG data has a complex, higher-order nature; after signal processing, this type of data is typically organized as a 4-way tensor consisting of trials by electrodes by frequency by time. 
+It records activity at a fast temporal resolution, that results in highly structured data.
+ECoG data has a complex, higher-order nature.
+After signal processing, this type of data is typically organized as a 4-way tensor with modalities for:
+1. trials
+1. electrodes
+1. frequencies resulting from the measurement of electrical activity
+1. time 
 
 Similarly to regularized PCA, Regularized Higher-Order Principal Component Analysis (rhoPCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
-We can find _K_ vectors for each mode that correspond to the strongest patterns, within the respective mode. 
+We can find _K_ vectors for each mode that correspond to the strongest patterns, within its respective mode. 
 This allows us to analyze modes individually, or a combination of them. 
 We compute decompositions using a variant of Candecomp-Parfac (CP) decomposition, which incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency, yielding directly interpretable factors.
 We assume that our tensor is a summation of outer products of the factor vectors:
@@ -15,6 +20,7 @@ Following steps from [1], rho-PCA ultimately solves the following tensor decompo
 ![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
 
 Additionally, we have an extension of rhoPCA, Regularized Higher Order Partial Least Squares (rhoPLS), that performs dimension reduction in a supervised setting for when trial labels are available.
+![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq3.png)
 
 ## Installation
 rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
