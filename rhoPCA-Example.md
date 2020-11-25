@@ -40,3 +40,13 @@ fprintf('Loading covariates: %s.\n', data_fn);
 X = h5read(data_fn, '/X');
 X = X(1:20,1:20,1:20,1:20);
 ```
+
+### Find the optimal hyper parameters for rho-PCA
+The following block of code implements nested BIC tuning described by Algorithm 3 in the paper.
+```Matlab
+tune = tune_rhopca(X, 'K', K, ...
+    'candidate_lamV', candidate_lamV, ...
+    'candidate_lamW', candidate_lamW, ...
+    'candidate_alphaW', candidate_alphaW, ...
+    'candidate_alphaT', candidate_alphaT);
+```
