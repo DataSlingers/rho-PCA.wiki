@@ -1,6 +1,6 @@
 ElectroCOrticoGraphy (ECoG) technology measures electrical activity in the human brain via electrodes placed directly on the cortical surface during neurosurgery. 
-It records activity at a fast temporal resolution, that results in highly structured data.
 ECoG data has a complex, higher-order nature.
+It records activity at a fast temporal resolution, that results in highly structured data.
 After signal processing, this type of data is typically organized as a 4-way tensor with modalities for:
 1. trials
 1. electrodes
@@ -8,9 +8,10 @@ After signal processing, this type of data is typically organized as a 4-way ten
 1. time 
 
 Similarly to regularized PCA, Regularized Higher-Order Principal Component Analysis (rhoPCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
-We can find _K_ vectors for each mode that correspond to the strongest patterns, within its respective mode. 
+We can find _K_ vectors for each mode that correspond to the strongest patterns, within their respective mode. 
 This allows us to analyze modes individually, or a combination of them. 
-We compute decompositions using a variant of Candecomp-Parfac (CP) decomposition, which incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency, yielding directly interpretable factors.
+rho-PCA computes tensor decompositions using a variant of Candecomp-Parfac (CP) decomposition, which incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency.
+In turn, this yields directly interpretable factors.
 We assume that our tensor is a summation of outer products of the factor vectors:
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq1.png)
 
@@ -19,7 +20,7 @@ Following steps from [1], rho-PCA ultimately solves the following tensor decompo
 
 ![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
 
-Additionally, we have an extension of rhoPCA, Regularized Higher Order Partial Least Squares (rhoPLS), that performs dimension reduction in a supervised setting for when trial labels are available.
+Additionally, we have an extension of rhoPCA, Regularized Higher Order Partial Least Squares (rhoPLS), that performs dimension reduction in a supervised setting when trial labels are available.
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq3.png)
 
 ## Installation
@@ -28,7 +29,8 @@ It depends on several functions from the MATLAB package [Tensor Toolbox](https:/
 
 ## Data
 The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
-This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, the data has been centered and scaled by trial. Please refer to [1] for details about the preprocessing procedures.
+This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, the data has been centered and scaled by trial. 
+Please refer to [1] for details about the preprocessing procedures.
 
 ## Examples
 We provide two scripts for tuning and running the dimension reduction techniques from [1]:
