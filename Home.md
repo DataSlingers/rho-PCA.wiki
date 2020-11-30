@@ -26,7 +26,7 @@ Additionally, we have an extension of rhoPCA, Regularized Higher Order Partial L
 ## Installation
 Clone this repository on your local machine.
 It depends on several functions from the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [2], so be sure to clone this repository too.
-rhoPCA was developed using MATLAB 2019a, and tested on MacOS v10.15.7 and Linux CentOS 7.5.
+rhoPCA was developed using MATLAB 2019a, and was tested on both MacOS v10.15.7 and Linux CentOS 7.5.
 
 ## Data
 The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
