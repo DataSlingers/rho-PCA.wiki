@@ -29,9 +29,9 @@ seed.value = 123;
 ```
 
 ### Configure the script and load the data
+Each HDF5 file contains data for a single patient.
 We use a subset of the data for ease of demonstration. 
 For a formal analysis, we recommend using a much larger proportion of the data set.
-All of the subjects' data is saved to a single HDF5 file.
 ```matlab
 % Set seed for reproducabiltiy
 rng(seed.value);
