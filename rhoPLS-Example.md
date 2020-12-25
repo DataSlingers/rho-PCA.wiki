@@ -33,9 +33,9 @@ seed.value = 123;
 
 ### Configure the script and load the data
 In this block we configure the script, load the data, and partition the data into cross validation sets.
+Each HDF5 file contains data for a single patient.
 We use a subset of the data for ease of demonstration. 
 For a formal analysis, we recommend using a much larger proportion of the data set.
-Each HDF5 file contains data for a single patient.
 ```matlab
 % Set seed for reproducabiltiy
 rng(seed.value);
