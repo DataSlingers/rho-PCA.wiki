@@ -8,17 +8,22 @@ In this example, we look at the patient YAH.
 ```MATLAB
 % Set data file name
 data_fn = "/path/to/GoogleDrive/FC_data/trial_center_scale/YAH/trial_center_scale_YAH.h5";
+
 % Path to Tensor Toolbox
 ttb_path = "/path/to/tensor_toolbox";
+
 % Path to rho-pca code
 rpca_path = "path/to/rho-PCA/rho_pca";
+
 % Number of pseudo-indepentdent factors to generate.
 K = 3;
+
 % Candidate parameters for hyperparameter tuning
 candidate_lamV = [0.1, .5];                   
 candidate_lamW = [0.1, .5];                         
 candidate_alphaW = [0.1, .5];                    
-candidate_alphaT = [0.1, .5];                      
+candidate_alphaT = [0.1, .5];      
+                
 % Set seed value for reproducabiltiy
 seed.value = 123;
 ```
@@ -65,7 +70,8 @@ It implements Algorithm 1 from the paper, and uses the optimal hyperparameters f
 
 ### Find the Cumulative Amount of Variance Explained (CAVE)
 Refer to Table 1, as well as figures, from the original paper for ideas of potential visualization with the rho-PCA factors. 
-In this section, we plot the Cumlative Amount of Variance Explained (CAVE).
+In this section, we plot the Cumulative Amount of Variance Explained (CAVE).
+This value tells us how much of the variance within the data is explained by the first _K_ factors.
 ```Matlab
 cave_vals = cave(U, X, 'k', K);
 
