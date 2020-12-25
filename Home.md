@@ -7,7 +7,7 @@ After signal processing, this type of data is typically organized as a 4-way ten
 1. frequencies resulting from the measurement of electrical activity
 1. time 
 
-Similarly to regularized PCA, Regularized Higher-Order Principal Component Analysis (rhoPCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
+Similarly to regularized PCA, Regularized Higher-Order Principal Component Analysis (rho-PCA) [1] helps identify influencing components for each modality: trials, electrodes, frequencies and time. 
 We can find _K_ vectors for each mode that correspond to the strongest patterns, within their respective mode. 
 This allows us to analyze modes individually, or a combination of them. 
 rho-PCA computes tensor decompositions using a variant of Candecomp-Parfac (CP) decomposition, which incorporates sparsity to select relevant electrodes and frequency bands, as well as smoothness over time and frequency.
@@ -20,18 +20,18 @@ Following steps from [1], rho-PCA ultimately solves the following tensor decompo
 
 ![rhoPCA tab](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/tab1.png)
 
-Additionally, we have an extension of rhoPCA, Regularized Higher Order Partial Least Squares (rhoPLS), that performs dimension reduction in a supervised setting when trial labels are available.
+Additionally, we have an extension of rho-PCA, Regularized Higher Order Partial Least Squares (rho-PLS), that performs dimension reduction in a supervised setting when trial labels are available.
 ![rhoPCA](https://github.com/DataSlingers/rho-PCA/blob/main/docs/figs/eq3.png)
 
 ## Installation
 Clone this repository on your local machine.
-It depends on several functions from the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [2], so be sure to clone this repository too.
+It depends on several functions from the MATLAB package [Tensor Toolbox](https://www.tensortoolbox.org) [2], so be sure to clone that as well.
 rhoPCA was developed using MATLAB 2019a, and was tested on both MacOS v10.15.7 and Linux CentOS 7.5.
 
 ## Data
-The processed data from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
-This data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, the data has been centered and scaled by trial. 
-Please refer to [1] for details about the preprocessing procedures.
+The processed HDF5 data files from the paper are available to download from this [Google Drive](https://drive.google.com/drive/folders/1waeMciTqeuvwj1OAsLxBzgvUwBKp56Vi?usp=sharing).
+The data was processed using the  FieldTrip  Toolbox  in  MATLAB  8.5.0  [3,4]  and [RAVE](https://openwetware.org/wiki/RAVE) [5]. Additionally, the data has been centered and scaled by trial. 
+Please refer to [1] for additional details about preprocessing.
 
 ## Examples
 We provide two scripts for tuning and running the dimension reduction techniques from [1]:
@@ -39,7 +39,7 @@ We provide two scripts for tuning and running the dimension reduction techniques
 1. [rhoPLS and nested cross-validation to select hyperparameters.](https://github.com/DataSlingers/rho-PCA/wiki/rhoPLS-Example)
 
 ## Visualizations
-There are many options to plot the interpretable factors from either rhoPCA or rhoPLS, as illustrated by [1].
+There are many options to plot the interpretable factors from either rho-PCA or rho-PLS, as illustrated by [1].
 [RAVE](https://openwetware.org/wiki/RAVE) [5] can be used to create visualizations of the interpretable factors.
 
 ## Citation
